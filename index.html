@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Dhruv Shah, a software engineer in Bengaluru. Selected work in distributed systems, AI and risk, and projects from IIT Guwahati.">
+  <title>Dhruv Shah · Software Engineer</title>
+  <link rel="icon" href="koi.svg">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/fraunces.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script src="daily.js" defer></script>
+  <script src="pond.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell">
+    <a class="brand" href="#home"><img src="koi.svg" alt="" width="42" height="42">Dhruv Shah</a>
+    <nav aria-label="Main"><a href="#home">Home</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#about">About</a></nav>
+    <div class="tools">
+      <button id="music" aria-pressed="false" title="Play original background music"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Music off</span></button>
+      <button id="theme" aria-label="Switch to dark mode" data-icon="moon"></button>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <div id="home">
+      <section class="hero" aria-label="Introduction">
+        <div class="intro">
+          <div class="eyebrow"><span class="status"></span>Bengaluru, India <span class="slash">/</span> <time id="clock"></time></div>
+          <h1>Hi, I’m <span>Dhruv<svg viewBox="0 0 225 19" preserveAspectRatio="none" aria-hidden="true"><path d="M3 15 Q92 -2 220 8 Q222 10 210 11 Q105 7 3 18Z"/></svg></span>.</h1>
+          <p>I’m a software engineer at <a href="#work">G2 Risk Solutions</a>. I build distributed systems and AI tools that help financial teams make sense of risk.</p>
+          <p>Off the clock, I’m usually solving puzzles or building something just to see how it works.</p>
+          <div class="social">
+            <a class="button" href="Dhruv-Shah-Resume.pdf" target="_blank" rel="noopener">Résumé <span data-icon="arrow"></span></a>
+            <a href="https://github.com/Dhruvpshahh" aria-label="GitHub" data-icon="github"></a>
+            <a href="https://www.linkedin.com/in/dhruvpshahh/" aria-label="LinkedIn" data-icon="linkedin"></a>
+            <a href="mailto:dhruvshah02643@gmail.com" aria-label="Email Dhruv" data-icon="mail"></a>
+          </div>
+        </div>
+        <div class="pond-area">
+        <button class="pond" aria-label="Feed the koi. Move your pointer or tap the water to guide them.">
+          <canvas aria-hidden="true"></canvas>
+          <span class="hint"><svg viewBox="0 0 57 36" aria-hidden="true"><path d="M55 33Q18 39 5 4M3 16 4 3 16 9"/></svg><span>feed the fish!</span></span>
+        </button>
+        <button id="expand-pond" aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg>Expand pond</button>
+        </div>
+      </section>
+      <section class="experience" id="work">
+        <div class="section-title"><h2>Work experience</h2><div class="switch" role="group" aria-label="Work detail level"><button aria-pressed="true" data-level="brief"><span data-icon="brief"></span>Brief</button><button aria-pressed="false" data-level="detailed"><span data-icon="detail"></span>Detailed</button></div></div>
+        <div id="jobs"></div>
+      </section>
+      <a class="next" href="#projects">Explore my projects <span data-icon="right"></span></a>
+    </div>
+    <section id="projects" class="page" hidden>
+      <div class="eyebrow">From the workbench</div><h1>Projects.</h1>
+      <p class="lead">Some started as assignments at IIT Guwahati. Others started with a question I couldn’t leave alone.</p>
+      <div class="filters" role="group" aria-label="Project type"><button aria-pressed="true">All</button><button aria-pressed="false">College</button><button aria-pressed="false">Personal</button></div>
+      <div id="project-list"></div>
+      <button class="inline" id="project-toggle" aria-expanded="false" aria-controls="more-projects">Show more +</button>
+      <div id="more-projects" hidden></div>
+      <a class="next" href="#about">More about me <span data-icon="right"></span></a>
+    </section>
+    <section id="about" class="page" hidden>
+      <div class="eyebrow">Bengaluru, India</div><h1>About me.</h1>
+      <p class="lead">I’m Dhruv Shah, a Software Engineer II at G2 Risk Solutions in Bengaluru. I build distributed systems and AI tools that help financial institutions assess merchant risk.</p>
+      <section class="journey">
+        <h2>What I work on</h2>
+        <p>My team brings together evidence from public records and merchant websites. I work on matching that evidence to the right business and keeping checks running when traffic spikes.</p>
+        <p>I joined G2 in 2024 to lead development of C-Trac, where I built a regulatory assistant that uses retrieval-augmented generation (RAG) to answer questions from RBI and HKMA notices. Before that, I worked on real-time ad bidding at Media.net.</p>
+        <a class="inline" href="#work">Read about my work <span data-icon="right"></span></a>
+      </section>
+      <div class="about-grid">
+        <article><h2>From Vadodara to Bengaluru</h2>
+          <p>I was born and raised in Vadodara, Gujarat. College took me to Guwahati, Assam, and work brought me to Bengaluru.</p>
+          <p>I’m fluent in Gujarati, Hindi and English. I picked up a little Assamese during college, and now I’m learning to understand Kannada.</p>
+        </article>
+        <article><h2>Life at IIT Guwahati</h2>
+          <p>I studied Computer Science and Engineering from 2020 to 2024, with a minor in Robotics and AI. My thesis explored how to protect machine learning models in hardware.</p>
+          <p>Outside the lab, I was elected Welfare Secretary at Kameng Hostel, representing more than 500 residents.</p>
+          <a href="#projects" class="inline">See the projects <span data-icon="right"></span></a>
+        </article>
+      </div>
+      <section class="journey"><h2>One more puzzle?</h2><p>I love the moment a complicated problem suddenly has a short answer. That’s what keeps me coming back to competitive programming. In Codeforces Round 894, I placed 572nd out of more than 40,000 participants.</p><button class="inline" id="puzzle" aria-haspopup="dialog">Try a Quant or MAT puzzle <span data-icon="right"></span></button></section>
+    </section>
+    <aside class="daily" aria-label="Daily picks" hidden>
+      <section class="sweet" aria-labelledby="sweet-heading">
+        <svg id="sweet-art" aria-hidden="true" viewBox="0 0 128 110"></svg>
+        <div>
+          <h2 id="sweet-heading">Sweet of the day</h2>
+          <div class="sweet-title"><h3 id="sweet-name"></h3><span id="sweet-place"></span></div>
+          <p id="sweet-note"></p>
+        </div>
+      </section>
+      <section class="soundtrack" aria-labelledby="soundtrack-heading">
+        <button id="record" aria-pressed="false"><span aria-hidden="true"></span></button>
+        <div>
+          <h2 id="soundtrack-heading">Today’s soundtrack</h2>
+          <h3 id="track-name"></h3>
+          <p id="track-mood"></p>
+        </div>
+      </section>
+    </aside>
+  </main>
+  <footer><div class="shell">
+    <div><h2>Let’s talk.</h2><a class="inline" href="mailto:dhruvshah02643@gmail.com">dhruvshah02643@gmail.com <span data-icon="arrow"></span></a><p>© Dhruv Shah · <a href="#home">Back to top ↑</a></p></div>
+    <button class="figure" aria-label="Ask little Dhruv for a fun fact"><img src="figurine.webp" width="195" height="198" loading="lazy" alt=""><span>psst!</span></button>
+  </div></footer>
+  <dialog aria-labelledby="dialog-title"><button class="close" aria-label="Close" data-icon="close"></button><div id="story"></div></dialog>
+  <div id="notice" role="status"></div>
+  <dialog id="lake" aria-label="Koi pond">
+    <div class="lake-bar"><strong>Koi pond</strong><button id="exit-pond" autofocus>Close ×</button></div>
+    <p>Drag to guide the koi · Tap to feed</p>
+  </dialog>
+</body>
+</html>
